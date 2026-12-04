@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="#000000">
+
+    <org.videolan.libvlc.util.VLCVideoLayout android:id="@+id/videoLayout"
+        android:layout_width="match_parent" android:layout_height="match_parent"/>
+
+    <View android:id="@+id/touch" android:layout_width="match_parent" android:layout_height="match_parent"/>
+
+    <TextView android:id="@+id/tvInfo" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="center" android:background="#99000000" android:textColor="#FFFFFF"
+        android:textSize="24sp" android:padding="16dp" android:visibility="gone"/>
+
+    <LinearLayout android:id="@+id/topBar" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="top" android:orientation="horizontal" android:gravity="center_vertical"
+        android:background="#88000000" android:paddingTop="8dp">
+        <TextView android:id="@+id/btnBack" style="@style/Ctl" android:text="←"/>
+        <TextView android:id="@+id/tvTitle" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:textColor="#FFFFFF" android:textSize="15sp"
+            android:singleLine="true" android:ellipsize="end"/>
+        <TextView android:id="@+id/btnSub" style="@style/Ctl" android:text="CC"/>
+        <TextView android:id="@+id/btnAudio" style="@style/Ctl" android:text="🔊"/>
+        <TextView android:id="@+id/btnSpeed" style="@style/Ctl" android:text="1x"/>
+        <TextView android:id="@+id/btnAspect" style="@style/Ctl" android:text="⤢"/>
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/bottomBar" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="bottom" android:orientation="vertical" android:background="#88000000"
+        android:paddingBottom="12dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="12dp" android:paddingEnd="12dp">
+            <TextView android:id="@+id/tvCur" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="#FFFFFF" android:text="00:00"/>
+            <SeekBar android:id="@+id/seek" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:max="1000"/>
+            <TextView android:id="@+id/tvTotal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="#FFFFFF" android:text="00:00"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center">
+            <TextView android:id="@+id/btnLock" style="@style/Ctl" android:text="🔒"/>
+            <TextView android:id="@+id/btnPrev" style="@style/Ctl" android:text="⏮"/>
+            <TextView android:id="@+id/btnPlay" style="@style/Ctl" android:text="⏸" android:textSize="30sp"/>
+            <TextView android:id="@+id/btnNext" style="@style/Ctl" android:text="⏭"/>
+            <TextView android:id="@+id/btnRotate" style="@style/Ctl" android:text="⟳"/>
+            <TextView android:id="@+id/btnPip" style="@style/Ctl" android:text="⧉"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView android:id="@+id/btnUnlock" style="@style/Ctl" android:text="🔓"
+        android:layout_gravity="center_vertical|start" android:layout_marginStart="16dp"
+        android:background="#88000000" android:visibility="gone"/>
+</FrameLayout>
